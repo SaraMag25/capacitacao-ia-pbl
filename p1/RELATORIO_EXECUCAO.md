@@ -23,4 +23,4 @@
 - **Forma de verificação:** Execução real dos 6 testes unitários (`unittest`), execução completa das 30 chamadas à API Gemini (`v1` e `v2`) e inspeção direta dos JSONs gerados em [comparacao_resultados.json](./resultados/comparacao_resultados.json).
 
 ## Link para o Vídeo
-*(A incluir após gravação e publicação.)*
+- **YouTube (Não listado):** https://youtu.be/X4r2kxs8iNE
